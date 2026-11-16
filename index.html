@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hongshen Shi · Urban Systems, EPFL</title>
+<meta name="description" content="Academic CV of Hongshen Shi, Master's student in Urban Systems at EPFL. Research on urban planning, mobility, public policy and social acceptability.">
+<meta property="og:title" content="Hongshen Shi · Academic CV">
+<meta property="og:description" content="Master's student in Urban Systems at EPFL. Urban planning, mobility, public policy and social acceptability.">
+<meta property="og:type" content="profile">
+<style>
+  :root {
+    --bg: #f7f4ee;
+    --surface: #fffdf9;
+    --ink: #1f2421;
+    --muted: #5f6661;
+    --line: #ddd6c8;
+    --accent: #1f5f5b;
+    --accent-soft: #e3eeea;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #151917;
+      --surface: #1c211f;
+      --ink: #e9e6df;
+      --muted: #a2a9a3;
+      --line: #313835;
+      --accent: #7fc4b8;
+      --accent-soft: #22302d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #151917;
+    --surface: #1c211f;
+    --ink: #e9e6df;
+    --muted: #a2a9a3;
+    --line: #313835;
+    --accent: #7fc4b8;
+    --accent-soft: #22302d;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+  .page {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 72px 32px 96px;
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 72px;
+  }
+
+  /* Sidebar */
+  .side { position: sticky; top: 72px; align-self: start; }
+  .side h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0 0 14px;
+  }
+  .role { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+  .role strong { color: var(--ink); font-weight: 600; }
+  .contact { margin: 22px 0 0; font-size: 0.92rem; }
+  .contact a { word-break: break-word; }
+  nav { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 22px; }
+  nav a {
+    display: block;
+    padding: 5px 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+  nav a:hover, nav a.active { color: var(--accent); text-decoration: none; }
+  nav a.active { font-weight: 600; }
+  .tools { margin-top: 28px; display: flex; gap: 8px; }
+  .btn {
+    font: inherit;
+    font-size: 0.8rem;
+    color: var(--muted);
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 5px 13px;
+    cursor: pointer;
+  }
+  .btn:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* Main */
+  main section { margin-bottom: 60px; }
+  main section:last-of-type { margin-bottom: 0; }
+  h2 {
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 22px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .lede {
+    font-family: var(--serif);
+    font-size: 1.32rem;
+    line-height: 1.55;
+    margin: 0 0 20px;
+    text-wrap: pretty;
+  }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .tags li {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 999px;
+    padding: 3px 13px;
+    font-size: 0.86rem;
+    font-weight: 500;
+  }
+
+  .entry {
+    display: grid;
+    grid-template-columns: 132px minmax(0, 1fr);
+    gap: 24px;
+    padding: 4px 0 28px;
+  }
+  .entry:last-child { padding-bottom: 0; }
+  .when {
+    color: var(--muted);
+    font-size: 0.84rem;
+    font-variant-numeric: tabular-nums;
+    padding-top: 5px;
+    line-height: 1.45;
+  }
+  h3 {
+    font-family: var(--serif);
+    font-size: 1.22rem;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 4px;
+    text-wrap: balance;
+  }
+  .sub { margin: 0; color: var(--ink); }
+  .meta { margin: 2px 0 0; color: var(--muted); font-size: 0.92rem; }
+  .entry ul { margin: 12px 0 0; padding-left: 18px; }
+  .entry li { margin-bottom: 7px; color: var(--ink); }
+  .entry li::marker { color: var(--accent); }
+  .badge {
+    display: inline-block;
+    font-family: var(--sans);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    padding: 0 6px;
+    margin-left: 6px;
+    vertical-align: 3px;
+    white-space: nowrap;
+  }
+
+  .skills { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 12px 24px; margin: 0; }
+  .skills dt { color: var(--muted); font-size: 0.84rem; padding-top: 3px; }
+  .skills dd { margin: 0; }
+
+  .awards { list-style: none; margin: 0; padding: 0; }
+  .awards li {
+    display: grid;
+    grid-template-columns: 132px minmax(0, 1fr);
+    gap: 24px;
+    padding: 0 0 12px;
+  }
+  .awards .when { padding-top: 3px; }
+
+  footer {
+    margin-top: 64px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.82rem;
+  }
+
+  @media (max-width: 860px) {
+    .page { grid-template-columns: 1fr; gap: 44px; padding: 44px 20px 64px; }
+    .side { position: static; }
+    .side h1 { font-size: 2.1rem; }
+    nav { display: none; }
+    .tools { margin-top: 20px; }
+  }
+  @media (max-width: 560px) {
+    .entry, .awards li, .skills { grid-template-columns: 1fr; gap: 2px; }
+    .entry { padding-bottom: 30px; }
+    .when { padding-top: 0; order: 2; }
+    .entry .when { order: 0; }
+    .skills dt { margin-top: 10px; }
+    .lede { font-size: 1.16rem; }
+  }
+  @media print {
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --muted: #444; --line: #bbb; --accent: #1f5f5b; --accent-soft: #eee; }
+    .page { display: block; padding: 0; max-width: none; }
+    .side { position: static; margin-bottom: 24px; }
+    nav, .tools, footer { display: none; }
+    main section { margin-bottom: 26px; }
+    .entry { break-inside: avoid; padding-bottom: 14px; }
+    body { font-size: 11pt; line-height: 1.45; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <aside class="side">
+    <h1>Hongshen Shi</h1>
+    <p class="role"><strong>MSc student, Urban Systems</strong><br>École Polytechnique Fédérale de Lausanne (EPFL)<br>Lausanne, Switzerland</p>
+    <p class="contact"><a href="mailto:hongshen.shi@epfl.ch">hongshen.shi@epfl.ch</a></p>
+
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#thesis">Thesis</a>
+      <a href="#research">Research</a>
+      <a href="#skills">Methods &amp; Skills</a>
+      <a href="#awards">Awards</a>
+    </nav>
+
+    <div class="tools">
+      <button class="btn" id="theme" type="button" aria-label="Switch colour theme">Dark mode</button>
+      <button class="btn" type="button" onclick="window.print()">Print / PDF</button>
+    </div>
+  </aside>
+
+  <main>
+
+    <section id="about">
+      <h2>About</h2>
+      <p class="lede">I study how cities change, and how the people who live in them respond to that change. My work combines surveys, interviews and computational text analysis to understand public attitudes toward planning, mobility and sustainability policy.</p>
+      <ul class="tags" aria-label="Research interests">
+        <li>Urban planning</li>
+        <li>Urban transitions</li>
+        <li>Mobility</li>
+        <li>Public policy</li>
+        <li>Sustainability</li>
+        <li>Social acceptability</li>
+        <li>Urban sociology</li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+
+      <div class="entry">
+        <div class="when">Sep 2026 – Present</div>
+        <div>
+          <h3>École Polytechnique Fédérale de Lausanne (EPFL)</h3>
+          <p class="sub">Master of Urban Systems</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Sep 2022 – Jun 2026</div>
+        <div>
+          <h3>The Chinese University of Hong Kong</h3>
+          <p class="sub">Bachelor of Social Science in Urban Studies <span class="badge">First Class Honours</span></p>
+          <p class="meta">Minor in Geography and Resource Management · Concentrations in Urban Planning and Design, and Urban Environment</p>
+          <p class="meta">Core courses: Sustainable Urban Transport (A), Environmental Planning and Assessment (A), Urban Form, Sense of Place and Well-Being (A), Urban Economic Studies (A), Designing Smart Cities (A-)</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Jan 2025 – Jun 2025</div>
+        <div>
+          <h3>University of Groningen, The Netherlands</h3>
+          <p class="sub">Semester exchange, Faculty of Spatial Sciences <span class="badge">8.7 / 10</span></p>
+          <p class="meta">Courses: Geographic Information Systems, Dutch Spatial Planning</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="thesis">
+      <h2>Bachelor Capstone Thesis</h2>
+
+      <div class="entry">
+        <div class="when">Sep 2025 – May 2026</div>
+        <div>
+          <h3>Public Acceptability of Post-Growth Planning in Hong Kong</h3>
+          <p class="meta">One-year independent research project <span class="badge">Grade A</span></p>
+          <ul>
+            <li>Conducted an independent mixed-methods study examining public attitudes toward alternative approaches to urban development and planning.</li>
+            <li>Designed a questionnaire survey and applied PLS-SEM in R to investigate relationships between values, beliefs, norms and policy acceptability.</li>
+            <li>Conducted and analysed semi-structured interviews to contextualise quantitative findings and investigate institutional barriers to policy implementation.</li>
+            <li>Integrated quantitative and qualitative evidence to examine the gap between public attitudes and institutional implementation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research &amp; Project Experience</h2>
+
+      <div class="entry">
+        <div class="when">Jan 2026 – May 2026</div>
+        <div>
+          <h3>Reframing Heritage Mobility: Enhancing Sustainable Ridership on Hong Kong Island Tramways</h3>
+          <p class="meta">Group research project</p>
+          <ul>
+            <li>Investigated mobility barriers and user experiences affecting Hong Kong Island Tramways, focusing on the intersection of sustainable mobility, accessibility, heritage preservation and tourism.</li>
+            <li>Conducted bilingual text mining and sentiment analysis of user-generated content from TripAdvisor, Xiaohongshu and Trip.com, using NLP to identify and compare informational, operational, payment and accessibility barriers.</li>
+            <li>Applied PLS-SEM and statistical analysis to examine relationships between perceived mobility barriers and public support for service improvements, integrating computational and survey evidence to inform recommendations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Sep 2025 – Dec 2025</div>
+        <div>
+          <h3>Critical Review of Hong Kong Planning Standards and Guidelines through a Circular Development Lens</h3>
+          <p class="meta">Research project</p>
+          <ul>
+            <li>Led a team-based critical evaluation of the HKPSG, developing and applying an analytical framework based on resource looping, adaptation and ecological regeneration to assess the integration of circularity principles.</li>
+            <li>Conducted qualitative policy analysis of the adaptation dimension, examining provisions for flexible land use, adaptive reuse, multi-functional spaces and evolving community needs.</li>
+            <li>Synthesised findings into planning and governance recommendations, including the establishment of an empowered interdepartmental task force to coordinate circular development across government sectors.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Sep 2024 – Dec 2024</div>
+        <div>
+          <h3>Assessing the Impact of Community-Oriented Heritage Revitalization on Sense of Place in the Neighbourhood</h3>
+          <p class="meta">Research project · Project leader</p>
+          <ul>
+            <li>Led an end-to-end quantitative study from research design and questionnaire development to fieldwork, statistical analysis and policy recommendations.</li>
+            <li>Designed and administered a bilingual community survey across two Hong Kong neighbourhoods; analysed relationships among revitalization, community interaction and sense of place using SPSS.</li>
+            <li>Translated empirical findings into recommendations for community participation and people-centred heritage revitalization.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Research Methods &amp; Technical Skills</h2>
+      <dl class="skills">
+        <dt>Quantitative</dt>
+        <dd>SEM / PLS-SEM, regression analysis, hypothesis testing, survey design and analysis, descriptive and inferential statistics</dd>
+        <dt>Qualitative</dt>
+        <dd>Semi-structured interviews, policy and document analysis, comparative studies, thematic analysis, literature review</dd>
+        <dt>Computational</dt>
+        <dd>Text mining, natural language processing and sentiment analysis, web scraping, data visualisation</dd>
+        <dt>Tools</dt>
+        <dd>SPSS, SmartPLS, ArcGIS / QGIS, ArcGIS StoryMaps, R, Python</dd>
+      </dl>
+    </section>
+
+    <section id="awards">
+      <h2>Awards</h2>
+      <ul class="awards">
+        <li><span class="when">2025 – 2026</span><span>BEAM Society Scholarship in Green Building Excellence</span></li>
+        <li><span class="when">2024 – 2025</span><span>Yasumoto International Exchange Scholarship</span></li>
+        <li><span class="when">2023 – 2024</span><span>Mr. Wan Pak Kuen Scholarship, New Asia College</span></li>
+        <li><span class="when">2023 – 2024</span><span>Head's List (Merit), New Asia College</span></li>
+      </ul>
+    </section>
+
+    <footer>© <span id="year">2026</span> Hongshen Shi · Last updated November 2026</footer>
+  </main>
+</div>
+
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById('theme');
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    if (saved) root.setAttribute('data-theme', saved);
+    function isDark() {
+      var t = root.getAttribute('data-theme');
+      return t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    }
+    function label() { btn.textContent = isDark() ? 'Light mode' : 'Dark mode'; }
+    label();
+    btn.addEventListener('click', function () {
+      var next = isDark() ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      label();
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    var links = [].slice.call(document.querySelectorAll('nav a'));
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) links.forEach(function (a) {
+            a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id);
+          });
+        });
+      }, { rootMargin: '-10% 0px -75% 0px' });
+      document.querySelectorAll('main section').forEach(function (s) { io.observe(s); });
+    }
+  })();
+</script>
+</body>
+</html>
