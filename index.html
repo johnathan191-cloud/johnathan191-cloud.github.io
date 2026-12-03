@@ -176,6 +176,16 @@
     white-space: nowrap;
   }
 
+  h3 a { color: inherit; }
+  h3 a:hover { color: var(--accent); }
+  .more {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  @media print { .more { display: none; } }
+
   .skills { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 12px 24px; margin: 0; }
   .skills dt { color: var(--muted); font-size: 0.84rem; padding-top: 3px; }
   .skills dd { margin: 0; }
@@ -299,7 +309,7 @@
       <div class="entry">
         <div class="when">Sep 2025 – May 2026</div>
         <div>
-          <h3>Public Acceptability of Post-Growth Planning in Hong Kong</h3>
+          <h3><a href="projects/post-growth-planning.html">Public Acceptability of Post-Growth Planning in Hong Kong</a></h3>
           <p class="meta">One-year independent research project <span class="badge">Grade A</span></p>
           <ul>
             <li>Conducted an independent mixed-methods study examining public attitudes toward alternative approaches to urban development and planning.</li>
@@ -307,6 +317,7 @@
             <li>Conducted and analysed semi-structured interviews to contextualise quantitative findings and investigate institutional barriers to policy implementation.</li>
             <li>Integrated quantitative and qualitative evidence to examine the gap between public attitudes and institutional implementation.</li>
           </ul>
+          <a class="more" href="projects/post-growth-planning.html">Research questions, model &amp; findings →</a>
         </div>
       </div>
     </section>
