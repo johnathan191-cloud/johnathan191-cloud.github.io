@@ -90,8 +90,8 @@ figure { margin: 8px 0 0; }
 figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 10px; line-height: 1.5; }
 
 .findings { list-style: none; margin: 0; padding: 0; counter-reset: f; }
-.findings li { position: relative; padding: 0 0 26px 48px; counter-increment: f; }
-.findings li::before {
+.findings > li { position: relative; padding: 0 0 26px 48px; counter-increment: f; }
+.findings > li::before {
   content: counter(f); position: absolute; left: 0; top: 0;
   width: 30px; height: 30px; border-radius: 50%; background: var(--accent-soft); color: var(--accent);
   font-weight: 600; font-size: 0.9rem; display: grid; place-items: center;
