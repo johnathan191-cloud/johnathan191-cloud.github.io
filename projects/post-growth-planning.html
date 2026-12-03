@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond Economic Growth · Hongshen Shi</title>
+<meta name="description" content="Bachelor capstone thesis by Hongshen Shi: a mixed-methods study of public acceptability of post-growth planning in Hong Kong using the Value-Belief-Norm theory.">
+<link rel="stylesheet" href="project.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../#thesis">← Hongshen Shi · Academic CV</a>
+
+  <p class="kicker">Bachelor capstone thesis</p>
+  <h1>Beyond Economic Growth</h1>
+  <p class="subtitle">Understanding public acceptability of post-growth planning in Hong Kong through the Value-Belief-Norm theory</p>
+
+  <dl class="facts">
+    <div><dt>When</dt><dd>Sep 2025 – May 2026</dd></div>
+    <div><dt>Programme</dt><dd>BSSc Urban Studies, The Chinese University of Hong Kong</dd></div>
+    <div><dt>Supervisor</dt><dd>Dr. Li Jing</dd></div>
+    <div><dt>Grade</dt><dd>A</dd></div>
+  </dl>
+
+  <ul class="stats" aria-label="Study at a glance">
+    <li><b>181</b><span>valid survey responses</span></li>
+    <li><b>12</b><span>semi-structured interviews</span></li>
+    <li><b>57.5%</b><span>of variance in acceptability explained</span></li>
+    <li><b>7 of 9</b><span>hypothesised paths supported</span></li>
+  </ul>
+
+  <h2>Overview</h2>
+  <p class="lede">Hong Kong's planning system is built around economic growth, and the costs are visible: unaffordable housing, cramped homes, lost green space. Post-growth planning proposes putting social and ecological well-being ahead of GDP expansion. This thesis asks whether Hong Kong's residents would accept that shift, and what shapes their view.</p>
+  <p>Using the Value-Belief-Norm (VBN) framework from environmental psychology, I combined a survey analysed with structural equation modelling and interviews with residents, academics, planners and policy experts. The result is the first empirical evidence on public support for post-growth principles in Hong Kong, and an explanation of why that support has not turned into policy.</p>
+
+  <h2>Research questions</h2>
+  <p class="rq-main">What is the public acceptability of post-growth planning principles in Hong Kong?</p>
+  <ol class="rq">
+    <li>To what extent do residents' basic values predict their acceptability of post-growth planning?</li>
+    <li>Does the Value-Belief-Norm chain mediate the relationship between basic values and acceptability?</li>
+    <li>Do post-growth specific beliefs affect acceptability directly, beyond their effect through the VBN chain?</li>
+    <li>Do socio-economic factors moderate the relationship between personal norms and acceptability?</li>
+  </ol>
+
+  <h2>Approach</h2>
+  <div class="methods">
+    <div>
+      <h3>Survey &amp; PLS-SEM</h3>
+      <p>A questionnaire with self-developed scales for post-growth beliefs and acceptability, validated with exploratory and confirmatory factor analysis, then modelled with PLS-SEM and 5,000-sample bootstrapping.</p>
+    </div>
+    <div>
+      <h3>Interviews</h3>
+      <p>Twelve semi-structured interviews with residents, academics, practising planners and a think tank, analysed thematically to explain the survey results.</p>
+    </div>
+    <div>
+      <h3>Institutional inquiry</h3>
+      <p>Written inquiries to the Legislative Council's Panel on Environmental Affairs, the Planning Department and the Town Planning Board on how far post-growth ideas reach policy.</p>
+    </div>
+  </div>
+
+  <h2>The model</h2>
+  <figure>
+    <div class="diagram">
+      <svg viewBox="0 0 800 272" role="img" aria-labelledby="mtitle mdesc" xmlns="http://www.w3.org/2000/svg">
+        <title id="mtitle">Structural model of post-growth planning acceptability</title>
+        <desc id="mdesc">Biospheric values predict ecological worldview (0.395), which predicts post-growth specific beliefs (0.433). Beliefs predict awareness of consequences (0.729), then ascription of responsibility (0.532), then personal norms (0.634), which predict acceptability (0.557). Beliefs also predict acceptability directly (0.335). Altruistic and egoistic values were not significant.</desc>
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/>
+          </marker>
+          <marker id="arr-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/>
+          </marker>
+        </defs>
+        <style>
+          .n rect { fill: var(--bg); stroke: var(--line); stroke-width: 1.2; }
+          .n.key rect { fill: var(--accent-soft); stroke: var(--accent); }
+          .n.ns rect { stroke-dasharray: 4 3; }
+          .n text { font: 600 13px var(--sans); fill: var(--ink); text-anchor: middle; }
+          .n.ns text { fill: var(--muted); font-weight: 500; }
+          .e { stroke: var(--accent); stroke-width: 1.8; fill: none; marker-end: url(#arr); }
+          .e.ns { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 4 3; marker-end: url(#arr-m); }
+          .c { font: 600 12px var(--sans); fill: var(--accent); text-anchor: middle; paint-order: stroke; stroke: var(--surface); stroke-width: 5px; stroke-linejoin: round; }
+          .c.ns { fill: var(--muted); font-weight: 500; }
+        </style>
+
+        <!-- edges -->
+        <line class="e" x1="140" y1="40" x2="218" y2="108"/>
+        <line class="e ns" x1="140" y1="120" x2="218" y2="120"/>
+        <line class="e ns" x1="140" y1="200" x2="218" y2="132"/>
+        <line class="e" x1="360" y1="120" x2="418" y2="120"/>
+        <line class="e" x1="570" y1="120" x2="648" y2="120"/>
+        <line class="e" x1="470" y1="144" x2="322" y2="214"/>
+        <line class="e" x1="360" y1="240" x2="418" y2="240"/>
+        <line class="e" x1="570" y1="240" x2="648" y2="240"/>
+        <line class="e" x1="725" y1="216" x2="725" y2="146"/>
+
+        <!-- coefficients -->
+        <text class="c" x="186" y="66">0.395</text>
+        <text class="c ns" x="179" y="114">0.032</text>
+        <text class="c ns" x="196" y="186">−0.199</text>
+        <text class="c" x="389" y="112">0.433</text>
+        <text class="c" x="609" y="112">0.335</text>
+        <text class="c" x="432" y="196">0.729</text>
+        <text class="c" x="389" y="232">0.532</text>
+        <text class="c" x="609" y="232">0.634</text>
+        <text class="c" x="756" y="185">0.557</text>
+
+        <!-- nodes -->
+        <g class="n"><rect x="0" y="16" width="140" height="48" rx="6"/><text x="70" y="45">Biospheric values</text></g>
+        <g class="n ns"><rect x="0" y="96" width="140" height="48" rx="6"/><text x="70" y="125">Altruistic values</text></g>
+        <g class="n ns"><rect x="0" y="176" width="140" height="48" rx="6"/><text x="70" y="205">Egoistic values</text></g>
+        <g class="n"><rect x="220" y="96" width="140" height="48" rx="6"/><text x="290" y="117">Ecological</text><text x="290" y="134">worldview</text></g>
+        <g class="n"><rect x="420" y="96" width="150" height="48" rx="6"/><text x="495" y="117">Post-growth</text><text x="495" y="134">specific beliefs</text></g>
+        <g class="n key"><rect x="650" y="96" width="150" height="48" rx="6"/><text x="725" y="125">Acceptability</text></g>
+        <g class="n"><rect x="220" y="216" width="140" height="48" rx="6"/><text x="290" y="237">Awareness of</text><text x="290" y="254">consequences</text></g>
+        <g class="n"><rect x="420" y="216" width="150" height="48" rx="6"/><text x="495" y="237">Ascription of</text><text x="495" y="254">responsibility</text></g>
+        <g class="n"><rect x="650" y="216" width="150" height="48" rx="6"/><text x="725" y="245">Personal norms</text></g>
+      </svg>
+    </div>
+    <figcaption>Structural model with standardised path coefficients. Solid paths are significant at p &lt; 0.001; dashed paths are not significant. The model explains 57.5% of the variance in acceptability (R² = 0.575).</figcaption>
+  </figure>
+
+  <h2>Key findings</h2>
+  <ol class="findings">
+    <li>
+      <h3>Acceptance runs on two drivers</h3>
+      <p>Support forms through a moral route, where beliefs about growth's harms activate a personal sense of obligation (the full VBN chain), and a rational route, where post-growth beliefs raise acceptability directly (β = 0.335). Together they explain 57.5% of the variance.</p>
+    </li>
+    <li>
+      <h3>Concern for nature matters more than concern for others</h3>
+      <p>Only biospheric values shaped respondents' ecological worldview (β = 0.395). Altruistic and egoistic values had no significant effect.</p>
+    </li>
+    <li>
+      <h3>"Growth fatigue" is shared across groups</h3>
+      <p>Gender, age, native language, education, length of residence and district did not moderate any path. Cantonese, Putonghua and English speakers expressed the same grievances about overdevelopment and housing.</p>
+    </li>
+    <li>
+      <h3>The Implementation Paradox</h3>
+      <p>Public support is high, yet no planner, academic or think tank interviewee could point to systemic reform under way. The gap is institutional, not attitudinal, and interviews traced it to three barriers:</p>
+      <ul class="barriers">
+        <li><b>Land-finance dependency.</b> A narrow tax base ties public revenue to land sales and property.</li>
+        <li><b>Vested interests and path dependence.</b> Developers, agencies and the Rail-plus-Property model frame growth as non-negotiable.</li>
+        <li><b>Weak civil society and low political efficacy.</b> Residents back the ideas but feel unable to influence planning, and few know the term "post-growth".</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h2>Implications</h2>
+  <ul class="plain">
+    <li><b>Speak residents' language.</b> Frame post-growth through everyday problems such as housing costs, crowding and open space, not academic terms.</li>
+    <li><b>Use both routes.</b> Pair moral arguments about ecological and intergenerational harm with concrete gains: more living space, less financial stress, better public amenities.</li>
+    <li><b>Reform the institutions.</b> Decouple public finance from land revenue, write sufficiency limits such as growth boundaries into statutory planning, and open land access to community land trusts and cooperatives.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <p class="muted">The sample leans young and highly educated, so attitudes among older and lower-income residents need further testing. "Post-growth" is an unfamiliar term, which may have led some respondents to answer from general environmental sentiment. The study is cross-sectional, and support may shift under economic downturn.</p>
+
+  <h2>Methods &amp; tools</h2>
+  <ul class="tags">
+    <li>Mixed methods</li>
+    <li>Questionnaire design</li>
+    <li>EFA / CFA</li>
+    <li>PLS-SEM</li>
+    <li>Moderation analysis</li>
+    <li>Semi-structured interviews</li>
+    <li>Thematic analysis</li>
+    <li>SmartPLS</li>
+    <li>R</li>
+  </ul>
+
+  <p class="end"><a href="../#research">← Back to the CV</a></p>
+</div>
+</body>
+</html>
