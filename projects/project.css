@@ -83,6 +83,11 @@ ol.rq li::marker { color: var(--accent); font-weight: 600; }
 .methods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .methods > div { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
 .methods p { font-size: 0.93rem; margin: 0; color: var(--muted); }
+.methods.sites { grid-template-columns: repeat(2, 1fr); }
+.methods .site-tag {
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 6px;
+}
 
 figure { margin: 8px 0 0; }
 .diagram { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
@@ -121,6 +126,6 @@ ul.plain li::marker { color: var(--accent); }
   .subtitle { font-size: 1.1rem; }
   .lede { font-size: 1.12rem; }
   .stats { grid-template-columns: repeat(2, 1fr); }
-  .methods { grid-template-columns: 1fr; }
+  .methods, .methods.sites { grid-template-columns: 1fr; }
   .diagram { padding: 14px; }
 }
