@@ -186,6 +186,15 @@
   }
   @media print { .more { display: none; } }
 
+  .cover {
+    display: block; margin: 14px 0 4px; overflow: hidden;
+    border: 1px solid var(--line); border-radius: 8px; background: var(--surface);
+  }
+  .cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .4s ease; }
+  .cover:hover img { transform: scale(1.02); }
+  @media (prefers-reduced-motion: reduce) { .cover img { transition: none; } }
+  @media print { .cover { display: none; } }
+
   .skills { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 12px 24px; margin: 0; }
   .skills dt { color: var(--muted); font-size: 0.84rem; padding-top: 3px; }
   .skills dd { margin: 0; }
@@ -246,6 +255,7 @@
       <a href="#education">Education</a>
       <a href="#thesis">Thesis</a>
       <a href="#research">Research</a>
+      <a href="#design">Design</a>
       <a href="#skills">Methods &amp; Skills</a>
       <a href="#awards">Awards</a>
     </nav>
@@ -375,6 +385,25 @@
             <li>Developed a smart city proposal through a design-thinking process, moving from root-cause analysis and a Theory of Change framework to a white paper advising Meituan on extending its Shenzhen drone delivery service to Hong Kong.</li>
             <li>Reviewed aviation regulations, drone technology and Shenzhen's low-altitude economy to identify regulatory, public-acceptance, weather and infrastructure barriers, and proposed pilot routes serving underserved areas in the New Territories.</li>
             <li>Built a hybrid public–private financing model and five-year financial projection (HK$21–40M initial investment, break-even in year 5), together with risk mitigation and a livelihood-oriented service model for elderly, disabled and remote residents.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="design">
+      <h2>Design Projects</h2>
+
+      <div class="entry">
+        <div class="when">Jan 2024 – May 2024</div>
+        <div>
+          <h3><a href="projects/mong-lung-street.html">Being Beyond Bamboo: Redesigning the Mong Lung Street Sitting-out Area, Shau Kei Wan</a></h3>
+          <p class="meta">Urban design and placemaking studio</p>
+          <a class="cover" href="projects/mong-lung-street.html" aria-hidden="true" tabindex="-1"><img src="projects/img/mls/cover.jpg" width="1400" height="788" loading="lazy" alt=""></a>
+          <ul>
+            <li>Conducted site, SWOT, user and stakeholder analysis of a public sitting-out area between two MTR exits, identifying inflexible space, insufficient seating and poor connection to the adjacent snack street.</li>
+            <li>Developed a redesign that retains the circular walkway while adding bamboo-inspired pavilions, a grand staircase, accessible lawns, seatable flowerbeds and movable seating, drawing on Shau Kei Wan's name as a "bamboo basket" bay.</li>
+            <li>Planned a four-phase implementation with public consultation and a two-year placemaking programme, evaluated against the Project for Public Spaces' Place Diagram.</li>
+            <li>Produced site plans, sections, axonometric drawings, 3D renders and collages for the final pin-up using Rhino, Illustrator, Photoshop and InDesign.</li>
           </ul>
         </div>
       </div>
