@@ -1,6 +1,6 @@
 /* Design portfolio pages. Paper, ink and the studio's bamboo green, set in Gill Sans like the pin-up boards. */
 :root {
-  --paper: #f3f0e8;
+  --paper: #ffffff;
   --wall: #dedad0;
   --white: #ffffff;
   --ink: #1b1f1a;
@@ -45,8 +45,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .bar nav { display: flex; gap: clamp(14px, 2vw, 28px); }
 .bar nav a { color: var(--muted); padding: 4px 0; border-bottom: 1px solid transparent; }
 .bar nav a:hover, .bar nav a.on { color: var(--ink); border-bottom-color: var(--ink); }
-.bar:not(.solid) nav { background: rgba(243, 240, 232, 0.9); padding: 6px 16px; }
-.bar.solid { background: rgba(243, 240, 232, 0.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 1px 0 var(--rule); padding-block: 12px; }
+.bar:not(.solid) nav { background: rgba(255, 255, 255, 0.92); padding: 6px 16px; }
+.bar.solid { background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 1px 0 var(--rule); padding-block: 12px; }
 main section[id], #intro { scroll-margin-top: 64px; }
 
 /* ---------- hero ---------- */
