@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reframing Heritage Mobility · Hongshen Shi</title>
+<meta name="description" content="Group research project on barriers to riding Hong Kong Island Tramways, combining bilingual text mining, multi-model sentiment analysis, a survey and PLS-SEM. Hongshen Shi was the data analyst.">
+<link rel="stylesheet" href="project.css?v=5">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<style>
+  .mine {
+    display: inline-block; vertical-align: 2px; margin-left: 10px;
+    font-size: 0.68rem; letter-spacing: 0.08em; color: var(--surface); background: var(--accent);
+    border-radius: 999px; padding: 1px 9px;
+  }
+  .pipe { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; counter-reset: s; }
+  .pipe li {
+    position: relative; display: grid; grid-template-columns: 130px 1fr; gap: 16px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    padding: 12px 16px; font-size: 0.92rem; color: var(--muted); line-height: 1.55; counter-increment: s;
+  }
+  .pipe li b { color: var(--ink); font-size: 0.98rem; }
+  .pipe li b::before { content: counter(s) "  "; color: var(--accent); }
+  .pipe li:not(:last-child)::after {
+    content: "↓"; position: absolute; left: 22px; bottom: -8px; transform: translateY(50%);
+    color: var(--accent); font-size: 0.85rem; background: var(--bg); line-height: 1; padding: 0 3px;
+  }
+  .bars { display: grid; gap: 14px; }
+  .bars .row { display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: center; }
+  .bars .lab b { display: block; font-size: 0.92rem; font-weight: 600; line-height: 1.3; }
+  .bars .lab span { font-size: 0.8rem; color: var(--muted); }
+  .bars .track { position: relative; height: 24px; background: var(--accent-soft); border-radius: 3px; }
+  .bars .track i { position: absolute; inset: 0 auto 0 0; background: var(--accent); border-radius: 3px; }
+  .bars .track em { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font-style: normal; font-weight: 600; font-size: 0.82rem; color: var(--surface); font-variant-numeric: tabular-nums; }
+  .bars .axis > div:last-child { display: flex; justify-content: space-between; font-size: 0.76rem; color: var(--muted); }
+  .heat { min-width: 420px; }
+  .heat td.cell { text-align: center; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .heat td.cell small { display: block; font-weight: 400; font-size: 0.76rem; opacity: 0.8; }
+  .agree { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 14px; margin-top: 18px; align-items: stretch; }
+  .agree figcaption { grid-column: 1 / -1; margin-top: 0; }
+  .hm { display: grid; grid-template-columns: auto repeat(4, minmax(0, 1fr)); gap: 3px; align-items: center; }
+  .hm span { font-size: 0.8rem; }
+  .hm .ch { text-align: center; color: var(--muted); padding-bottom: 4px; }
+  .hm .rh { color: var(--muted); text-align: right; padding-right: 8px; white-space: nowrap; }
+  .hm .c { aspect-ratio: 1.25; display: grid; place-items: center; border-radius: 3px; font-weight: 600; font-size: 0.86rem; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .hm .c.dk { color: var(--surface); }
+  .hm .c.self { opacity: 0.55; }
+  .hm-key { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 0.74rem; color: var(--muted); }
+  .hm-key i { flex: 1; height: 8px; border-radius: 4px; background: linear-gradient(to right, color-mix(in srgb, var(--accent) 6%, var(--surface)), var(--accent)); border: 1px solid var(--line); }
+  .notes { display: grid; gap: 14px; }
+  .notes > div { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; display: flex; flex-direction: column; justify-content: center; }
+  .notes p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+  .notes b.big { display: block; font-family: var(--serif); font-size: 1.6rem; color: var(--accent); line-height: 1.2; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+  @media (max-width: 760px) {
+    .pipe li { grid-template-columns: 1fr; gap: 2px; }
+    .agree { grid-template-columns: 1fr; }
+    .hm .rh { font-size: 0.74rem; padding-right: 6px; }
+    .hm .ch { font-size: 0.72rem; }
+    .bars .row { grid-template-columns: 104px 1fr; gap: 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../#research">← Hongshen Shi · Academic CV</a>
+
+  <p class="kicker">Group research project · Data analyst</p>
+  <h1>Reframing Heritage Mobility</h1>
+  <p class="subtitle">Enhancing sustainable ridership on Hong Kong Island Tramways</p>
+
+  <dl class="facts">
+    <div><dt>When</dt><dd>Jan 2026 – May 2026</dd></div>
+    <div><dt>Course</dt><dd>URSP3300, The Chinese University of Hong Kong</dd></div>
+    <div><dt>My role</dt><dd>Data analyst: text mining, sentiment analysis and PLS-SEM</dd></div>
+  </dl>
+
+  <ul class="stats" aria-label="Study at a glance">
+    <li><b>4,622</b><span>reviews and comments scraped from three platforms</span></li>
+    <li><b>292</b><span>barrier-related comments scored for friction</span></li>
+    <li><b>4</b><span>barrier types: operational, informational, payment, accessibility</span></li>
+    <li><b>60</b><span>survey respondents, residents and tourists</span></li>
+  </ul>
+
+  <h2>Overview</h2>
+  <p class="lede">Hong Kong's double-decker "Ding Ding" trams are cheap, low-carbon and a living piece of heritage, yet ridership keeps falling as passengers choose the faster MTR and buses. Tourists, an obvious growth market, make up only a small share of riders.</p>
+  <p>This project asked what actually stops people from riding: unclear routes and stops, payment confusion, slow and crowded trips, or the steep steps of a 1900s design. We combined what visitors write online with a survey of residents and tourists, then looked at how other heritage systems, in San Francisco and Melbourne, have handled the same tension between preservation and usability.</p>
+
+  <h2>My role</h2>
+  <p>I was the team's data analyst and built the quantitative side of the study from raw data to results:</p>
+  <ul class="plain">
+    <li><b>Text mining.</b> Scraped and cleaned bilingual user-generated content from TripAdvisor, Xiaohongshu and Trip.com, and classified it into four barrier types.</li>
+    <li><b>Sentiment analysis.</b> Designed a friction-scored sentiment pipeline that combines several large language models with open-source NLP baselines, and compared barriers across visitor groups and seasons.</li>
+    <li><b>PLS-SEM.</b> Modelled how perceived barriers relate to support for service improvements in the survey data, including whether being a resident or a tourist changes that link.</li>
+  </ul>
+
+  <h2>Text-mining pipeline <span class="mine">My analysis</span></h2>
+  <ol class="pipe">
+    <li><b>Scrape</b><span>2016–2026 reviews: 2,452 from TripAdvisor, 2,047 Xiaohongshu comments on 26 posts, 123 from Trip.com. Built with MediaCrawler, BeautifulSoup and Pandas.</span></li>
+    <li><b>Clean</b><span>Regex removed tags, emojis and noise; a custom exclusion list dropped spam and off-topic threads; texts under five characters were excluded.</span></li>
+    <li><b>Categorise</b><span>Rule-based tagging into informational, payment, operational and accessibility barriers.</span></li>
+    <li><b>Score</b><span>Each comment rated from 0 (no barrier) to −1 (severe frustration) by an ensemble of models.</span></li>
+    <li><b>Compare</b><span>Barriers contrasted by visitor origin, season and the number of barriers a rider faced at once.</span></li>
+  </ol>
+
+  <h3 style="margin-top:32px">Scoring friction, not general mood</h3>
+  <p>Standard sentiment tools rate how positive a review is overall, so a fond review that mentions being completely lost still reads as neutral. I calibrated the scale to measure mobility friction instead. Claude Sonnet, Gemini Flash and Kimi each scored every comment with chain-of-thought prompting, giving a rationale before the score. VADER (English) and a fine-tuned RoBERTa model (Chinese) served as open-source anchors. The final score is the ensemble mean, and comments where two runs disagreed by more than 0.3 were checked by hand.</p>
+  <figure class="agree">
+    <div class="diagram">
+      <div class="hm" role="img" aria-label="Correlation between model scores. Kimi and Claude 0.78, Kimi and Gemini 0.84, Claude and Gemini 0.91. The open-source baseline correlates 0.19 with Kimi, 0.17 with Claude and 0.21 with Gemini.">
+        <span></span><span class="ch">Kimi</span><span class="ch">Claude</span><span class="ch">Gemini</span><span class="ch">Open-source</span>
+        <span class="rh">Kimi</span><span class="c dk self" style="background:color-mix(in srgb, var(--accent) 90%, var(--surface))">1.00</span><span class="c dk" style="background:color-mix(in srgb, var(--accent) 72%, var(--surface))">0.78</span><span class="c dk" style="background:color-mix(in srgb, var(--accent) 77%, var(--surface))">0.84</span><span class="c" style="background:color-mix(in srgb, var(--accent) 22%, var(--surface))">0.19</span>
+        <span class="rh">Claude</span><span class="c dk" style="background:color-mix(in srgb, var(--accent) 72%, var(--surface))">0.78</span><span class="c dk self" style="background:color-mix(in srgb, var(--accent) 90%, var(--surface))">1.00</span><span class="c dk" style="background:color-mix(in srgb, var(--accent) 82%, var(--surface))">0.91</span><span class="c" style="background:color-mix(in srgb, var(--accent) 20%, var(--surface))">0.17</span>
+        <span class="rh">Gemini</span><span class="c dk" style="background:color-mix(in srgb, var(--accent) 77%, var(--surface))">0.84</span><span class="c dk" style="background:color-mix(in srgb, var(--accent) 82%, var(--surface))">0.91</span><span class="c dk self" style="background:color-mix(in srgb, var(--accent) 90%, var(--surface))">1.00</span><span class="c" style="background:color-mix(in srgb, var(--accent) 24%, var(--surface))">0.21</span>
+        <span class="rh">Open-source</span><span class="c" style="background:color-mix(in srgb, var(--accent) 22%, var(--surface))">0.19</span><span class="c" style="background:color-mix(in srgb, var(--accent) 20%, var(--surface))">0.17</span><span class="c" style="background:color-mix(in srgb, var(--accent) 24%, var(--surface))">0.21</span><span class="c dk self" style="background:color-mix(in srgb, var(--accent) 90%, var(--surface))">1.00</span>
+      </div>
+      <div class="hm-key"><span>0</span><i></i><span>1.0</span></div>
+    </div>
+    <div class="notes">
+      <div><b class="big">0.78–0.91</b><p>Correlation among the three LLMs: they read friction consistently.</p></div>
+      <div><b class="big">0.17–0.21</b><p>Correlation between the LLMs and the open-source baseline (VADER, RoBERTa), which tended to read distress as neutral.</p></div>
+    </div>
+    <figcaption>Correlation between each model's friction scores across the scored comments, an internal validity check before averaging them into the ensemble score.</figcaption>
+  </figure>
+
+  <h2>What visitors complain about <span class="mine">My analysis</span></h2>
+  <figure>
+    <div class="diagram bars" role="img" aria-label="Average friction score by barrier type: accessibility −0.31 from 9 mentions, operational −0.26 from 201, informational −0.19 from 52, payment −0.14 from 42.">
+      <div class="row"><div class="lab"><b>Accessibility</b><span>9 mentions</span></div><div class="track"><i style="width:89%"><em>−0.31</em></i></div></div>
+      <div class="row"><div class="lab"><b>Operational</b><span>201 mentions</span></div><div class="track"><i style="width:74%"><em>−0.26</em></i></div></div>
+      <div class="row"><div class="lab"><b>Informational</b><span>52 mentions</span></div><div class="track"><i style="width:54%"><em>−0.19</em></i></div></div>
+      <div class="row"><div class="lab"><b>Payment</b><span>42 mentions</span></div><div class="track"><i style="width:40%"><em>−0.14</em></i></div></div>
+      <div class="row axis"><div></div><div><span>0 (no friction)</span><span>−0.35</span></div></div>
+    </div>
+    <figcaption>Mean ensemble friction score by barrier type, for comments from 2018 onward. Longer bars mean stronger frustration; one comment can raise more than one barrier.</figcaption>
+  </figure>
+
+  <ol class="findings" style="margin-top:28px">
+    <li>
+      <h3>Operational problems are everywhere</h3>
+      <p>Slow trips, crowding and the lack of air-conditioning account for two thirds of all barrier mentions. Frustration with them sharpens in summer, from −0.24 to −0.31, which ties it to heat and crowding on board rather than to the service as a whole.</p>
+    </li>
+    <li>
+      <h3>Accessibility is rare online, but the most painful</h3>
+      <p>Only nine comments raise it, yet they carry the strongest frustration. Silence here likely reflects people with reduced mobility who have already given up on the tram, not an absence of the problem.</p>
+    </li>
+    <li>
+      <h3>Different visitors hit different walls</h3>
+      <p>International visitors mostly write about operations; Mainland Chinese visitors run into information problems far more often.</p>
+    </li>
+  </ol>
+
+  <figure>
+    <div class="table-wrap">
+      <table class="grid heat">
+        <thead><tr><th>Barrier</th><th class="num" style="text-align:center">Mainland Chinese<br><span style="text-transform:none;letter-spacing:0">Xiaohongshu, Trip.com</span></th><th class="num" style="text-align:center">International<br><span style="text-transform:none;letter-spacing:0">TripAdvisor</span></th></tr></thead>
+        <tbody>
+          <tr><td>Accessibility</td><td class="cell" data-v="0.23">−0.23<small>n = 5</small></td><td class="cell" data-v="0.30">−0.30<small>n = 4</small></td></tr>
+          <tr><td>Informational</td><td class="cell" data-v="0.16">−0.16<small>n = 37</small></td><td class="cell" data-v="0.24">−0.24<small>n = 15</small></td></tr>
+          <tr><td>Operational</td><td class="cell" data-v="0.30">−0.30<small>n = 15</small></td><td class="cell" data-v="0.24">−0.24<small>n = 186</small></td></tr>
+          <tr><td>Payment</td><td class="cell" data-v="0.14">−0.14<small>n = 12</small></td><td class="cell" data-v="0.14">−0.14<small>n = 30</small></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figcaption>Mean friction score and number of mentions by visitor origin. Darker cells mean stronger frustration.</figcaption>
+  </figure>
+
+  <h2>What the survey adds</h2>
+  <p>The team's survey of 60 residents and tourists covered wayfinding, physical and payment barriers, and support for proposed improvements. The missing real-time app was the single largest information barrier (3.67 out of 5), and among people who had never taken the tram, most said they did not know the stops and routes. Passengers travelling with luggage, prams or mobility aids reported far higher physical barriers than others (17.5 vs 11.9, p &lt; 0.05). Residents and tourists did not differ significantly in perceived information barriers.</p>
+
+  <h2>From barriers to support for change <span class="mine">My analysis</span></h2>
+  <p>I used PLS-SEM to test whether people who face more barriers are more willing to support improvements such as a real-time app, digital screens or raised boarding platforms, and whether being a resident or a tourist changes that relationship.</p>
+  <figure>
+    <div class="diagram">
+      <svg viewBox="0 0 720 268" role="img" aria-labelledby="ptitle pdesc" xmlns="http://www.w3.org/2000/svg">
+        <title id="ptitle">PLS-SEM model of barriers and support for change</title>
+        <desc id="pdesc">Information barrier to support for change: 0.366, p = 0.052, near-significant. Payment experience to support: −0.322, not significant. Physical barrier to support: −0.277, not significant. Respondent identity, resident or tourist, has no direct effect (−0.013) and does not moderate the information path (−0.036).</desc>
+        <defs>
+          <marker id="pa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker>
+          <marker id="pm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/></marker>
+        </defs>
+        <style>
+          .n rect { fill: var(--bg); stroke: var(--line); stroke-width: 1.2; }
+          .n.key rect { fill: var(--accent-soft); stroke: var(--accent); }
+          .n.ns rect { stroke-dasharray: 4 3; }
+          .n text { font: 600 13px var(--sans); fill: var(--ink); text-anchor: middle; }
+          .n.ns text { fill: var(--muted); font-weight: 500; }
+          .e { stroke: var(--accent); stroke-width: 2; fill: none; marker-end: url(#pa); }
+          .e.ns { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 4 3; marker-end: url(#pm); }
+          .c { font: 600 12px var(--sans); fill: var(--accent); text-anchor: middle; paint-order: stroke; stroke: var(--surface); stroke-width: 5px; stroke-linejoin: round; }
+          .c.ns { fill: var(--muted); font-weight: 500; }
+        </style>
+
+        <line class="e" x1="190" y1="124" x2="508" y2="146"/>
+        <line class="e ns" x1="190" y1="190" x2="508" y2="166"/>
+        <line class="e ns" x1="190" y1="248" x2="508" y2="178"/>
+        <line class="e ns" x1="300" y1="44" x2="345" y2="127"/>
+        <line class="e ns" x1="420" y1="36" x2="540" y2="132"/>
+
+        <text class="c" x="300" y="122">0.366 · p = 0.052</text>
+        <text class="c ns" x="300" y="188">−0.322 · n.s.</text>
+        <text class="c ns" x="300" y="230">−0.277 · n.s.</text>
+        <text class="c ns" x="330" y="82">−0.036 · n.s.</text>
+        <text class="c ns" x="500" y="84">−0.013 · n.s.</text>
+
+        <g class="n"><rect x="10" y="100" width="180" height="48" rx="6"/><text x="100" y="129">Information barrier</text></g>
+        <g class="n ns"><rect x="10" y="166" width="180" height="48" rx="6"/><text x="100" y="195">Payment experience</text></g>
+        <g class="n ns"><rect x="10" y="218" width="180" height="44" rx="6"/><text x="100" y="245">Physical barrier</text></g>
+        <g class="n ns"><rect x="250" y="4" width="200" height="40" rx="6"/><text x="350" y="29">Resident or tourist</text></g>
+        <g class="n key"><rect x="510" y="132" width="200" height="52" rx="6"/><text x="610" y="155">Support for</text><text x="610" y="172">tram improvements</text></g>
+      </svg>
+    </div>
+    <figcaption>Standardised path coefficients. The solid path is near-significant (p = 0.052, f² = 0.14); dashed paths are not significant (p &gt; 0.05). The arrow from "Resident or tourist" to the information path tests moderation. SRMR = 0.115.</figcaption>
+  </figure>
+  <p style="margin-top:22px">Only information barriers came close to predicting support: people who struggled most to find stops, routes and arrival times were the keenest on change, with a moderate effect size. Being a resident or a tourist neither predicted support directly nor changed this relationship, so information gaps are a shared problem rather than a tourist one. With 60 respondents the model has limited power, so I read it as a direction for further testing, consistent with the text-mining and survey results.</p>
+
+  <h2>Hypotheses</h2>
+  <div class="table-wrap">
+    <table class="grid">
+      <thead><tr><th>Hypothesis</th><th>Outcome</th></tr></thead>
+      <tbody>
+        <tr><td>H1. Informational barriers deter tourist ridership more than operational, accessibility, alternative or financial barriers.</td><td><span class="lvl strong">Supported</span></td></tr>
+        <tr><td>H2. The high boarding step of the double-decker heritage design limits both inclusive tourism and local ridership.</td><td><span class="lvl limited">Partly rejected</span></td></tr>
+        <tr><td>H3. Incremental universal design and layered heritage interpretation from cities such as Melbourne and San Francisco can be adapted without compromising historic character.</td><td><span class="lvl partial">Partly supported</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted" style="margin-top:12px;font-size:0.92rem">H2 was only partly rejected because complaints about access were few and ratings moderate, which more likely reflects that people with mobility impairments have stopped using the tram.</p>
+
+  <h2>Recommendations</h2>
+  <ul class="plain">
+    <li><b>Fix information first.</b> Launch or upgrade a real-time arrival app, for example as a WeChat mini-program, and add screens on board showing the route and nearby attractions. This was the most supported measure in the survey.</li>
+    <li><b>Pilot low-cost boarding platforms.</b> Following Melbourne, trial three to five removable platforms at busy tourist stops such as Central and Causeway Bay, with no permanent construction.</li>
+    <li><b>Give retired trams a second life.</b> Convert two or three into a tourist information kiosk, a heritage café or a depot display to grow non-fare income.</li>
+    <li><b>Grow tourism without crowding out locals.</b> San Francisco's cable cars show that a tourist-only heritage system can run deep deficits, so changes should be gradual and keep the tram useful for residents.</li>
+  </ul>
+
+  <h2>Limitations</h2>
+  <p class="muted">TripAdvisor, Xiaohongshu and Trip.com capture visitors, not daily local commuters, and international reviews dominate the operational category. Sarcasm, irony and local slang remain hard for models trained mostly on standard Mandarin and English; LLMs read local expressions better than the baselines but are not deterministic. The survey sample is small and under-represents older riders and people with significant mobility impairments.</p>
+
+  <h2>Methods &amp; tools</h2>
+  <ul class="tags">
+    <li>Web scraping</li>
+    <li>Text mining</li>
+    <li>Sentiment analysis</li>
+    <li>LLM ensemble scoring</li>
+    <li>Chain-of-thought prompting</li>
+    <li>VADER</li>
+    <li>RoBERTa</li>
+    <li>PLS-SEM</li>
+    <li>Moderation analysis</li>
+    <li>Python</li>
+    <li>Pandas</li>
+    <li>BeautifulSoup</li>
+    <li>MediaCrawler</li>
+    <li>SmartPLS</li>
+  </ul>
+
+  <p class="end"><a href="../#research">← Back to the CV</a></p>
+</div>
+<script>
+  document.querySelectorAll('.heat td.cell').forEach(function (td) {
+    var v = parseFloat(td.dataset.v), pct = Math.round(12 + (v - 0.12) / 0.2 * 78);
+    td.style.background = 'color-mix(in srgb, var(--accent) ' + pct + '%, transparent)';
+    if (pct > 55) td.style.color = 'var(--surface)';
+  });
+</script>
+</body>
+</html>
